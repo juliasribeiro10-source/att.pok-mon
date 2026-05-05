@@ -1,0 +1,65 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Caixa central */
+.container {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Campo de texto */
+input {
+    width: 70%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Botão de busca */
+button {
+    padding: 8px 16px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 6px;
+}
+
+button:hover {
+    background-color: #b02a37;
+}
+
+/* Imagem do Pokémon */
+img {
+    width: 150px;
+    height: 150px;
+}
+
+/* Mensagem de erro */
+#msgErro {
+    background-color: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 16px;
+    color: #856404;
+}
+
+/* Classe que esconde qualquer elemento */
+.escondido {
+    display: none;
+}
